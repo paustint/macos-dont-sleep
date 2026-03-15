@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./build.sh)",
+      "Bash(swift scripts/generate-icon.swift build/DontSleep.iconset)"
+    ]
+  }
+}
